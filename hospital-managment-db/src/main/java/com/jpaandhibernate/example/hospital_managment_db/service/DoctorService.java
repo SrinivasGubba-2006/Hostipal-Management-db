@@ -16,6 +16,6 @@ public class DoctorService {
 
     public String saveDoctor(Doctor doctor){
         doctorRepository.save(doctor);
-        return "Doctor saved successfully!!!";
+        return "Doctor saved successfully!!";
     }
 }
